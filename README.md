@@ -2,6 +2,8 @@
 
 <p align="center"><b><a href="https://sprechen-independent.pages.dev">Open the app | افتح التطبيق</a></b><br>Web app · Arabic interface · Early version</p>
 
+<p align="center"><b>Android APK 1.3 (versionCode 4)</b> · <a href="https://drive.usercontent.google.com/download?id=1xNUf410u6qK5J0p1kTvMih0xGq0eoFj3&export=download&confirm=t">Download the APK | حمّل التطبيق</a><br>Test build · نسخة تجريبية · لسه ما اتجرّبتش على تليفون</p>
+
 <div dir="rtl">
 
 ## عن التطبيق
